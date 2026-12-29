@@ -1,12 +1,12 @@
-# Homebrew tap of Jo-ReverseLab
+# Homebrew tap of Johannes Duman
 
 ```sh
-brew install --cask jo-reverselab/tap/mediatidy
+brew install --cask johannesduman/tap/mediatidy
 ```
 
 | Cask | App |
 |---|---|
-| `mediatidy` | [MediaTidy](https://github.com/Jo-ReverseLab/media-tidy-mac) – back up, deduplicate and sort photos and videos on macOS |
+| `mediatidy` | [MediaTidy](https://github.com/johannesduman/media-tidy-mac) – back up, deduplicate and sort photos and videos on macOS |
 
 Updates: `brew upgrade`. The casks are updated automatically when a new release is published.
 

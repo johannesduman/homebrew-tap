@@ -10,16 +10,22 @@ permissions:
   contents: read
 
 jobs:
-  audit:
-    runs-on: macos-15-intel
+  style:
+    runs-on: ubuntu-latest  # has ready-made packages for the style tools
     timeout-minutes: 15
     steps:
-      # Also taps this repository as jo-reverselab/tap
+      # Also taps this repository as johannesduman/tap
       - uses: Homebrew/actions/setup-homebrew@d482da0e602890d3160aade42e72c8556103bf04 # 2026.10.26.1
       - name: Style
-        run: brew style jo-reverselab/tap
+        run: brew style johannesduman/tap
+
+  audit:
+    runs-on: macos-15-intel  # the audit opens the disk image; Apple silicon runners are often unavailable
+    timeout-minutes: 15
+    steps:
+      - uses: Homebrew/actions/setup-homebrew@d482da0e602890d3160aade42e72c8556103bf04 # 2026.10.26.1
       - name: Audit
         run: |
-          for cask in "$(brew --repository jo-reverselab/tap)"/Casks/*.rb; do
-            brew audit --cask --strict --online "jo-reverselab/tap/$(basename "$cask" .rb)"
+          for cask in "$(brew --repository johannesduman/tap)"/Casks/*.rb; do
+            brew audit --cask --strict --online "johannesduman/tap/$(basename "$cask" .rb)"
           done
