@@ -1,6 +1,6 @@
 cask "mediatidy" do
-  version "1.0.0"
-  sha256 "f27bf26c6598a7f25309e54549164febc1767e9afbc52a690fa4721e99068a63"
+  version "1.0.1"
+  sha256 "2e334d93f561b12ee1ddd55c16a969e21937909917e836deb275022bbda77026"
 
   url "https://github.com/johannesduman/media-tidy-mac/releases/download/v#{version}/MediaTidy-#{version}.dmg"
   name "MediaTidy"
