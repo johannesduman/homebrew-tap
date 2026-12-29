@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   audit:
-    runs-on: macos-latest  # Homebrew has no Intel packages any more
+    runs-on: ubuntu-latest  # macOS runners: no Homebrew packages (Intel) or often unavailable (Apple silicon)
     timeout-minutes: 15
     steps:
       # Also taps this repository as johannesduman/tap
